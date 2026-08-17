@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+Thumbs.db
+morph-home.png
+morph-conversion.png
+morph-mobile.png
+conversion-check.json
